@@ -2,7 +2,7 @@
 vungle.com, 6a99896917527b2eaf812028, DIRECT, c107d686becd2d77
 
 # Start.io
-start.io, 162328800, RESELLER
+start.io, 165842537, DIRECT
 
 # InMobi (ligne directe + revendeurs autorisés — liste exhaustive)
 inmobi.com, a09d6ec3cf2f472aaf130bd1d7844fb5, DIRECT, 83e75a7ae333ca9d
