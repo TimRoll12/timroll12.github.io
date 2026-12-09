@@ -1,5 +1,76 @@
 <!DOCTYPE html>
-<html>
-  <head><meta charset="utf-8"><title>Rolling Byte Studio</title></head>
-  <body><h1>Rolling Byte Studio - Depth Runner</h1></body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rolling Byte Studio</title>
+<meta name="description" content="Rolling Byte Studio makes indie mobile games for Android: Depth Runner, Cosmic Crop and Downwards.">
+<link rel="icon" href="img/rbs-logo.png">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: radial-gradient(1200px 600px at 50% -10%, #12306a 0%, #070d22 60%, #040712 100%); color: #e8eefc; min-height: 100vh; }
+  main { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { text-align: center; margin-bottom: 40px; }
+  header img { width: 150px; height: auto; }
+  h1 { font-size: 2.2rem; margin: 16px 0 8px; color: #7fdcff; letter-spacing: .02em; }
+  header p { margin: 0 auto; max-width: 560px; color: #b9c6e6; line-height: 1.5; }
+  .games { display: grid; gap: 18px; }
+  .game { display: flex; gap: 18px; align-items: center; padding: 18px; border-radius: 18px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); }
+  .game img { width: 96px; height: 96px; border-radius: 22px; flex: none; image-rendering: auto; }
+  .game h2 { margin: 0 0 4px; font-size: 1.3rem; }
+  .game p { margin: 0 0 10px; color: #b9c6e6; line-height: 1.45; font-size: .95rem; }
+  .btn { display: inline-block; padding: 9px 16px; border-radius: 999px; font-weight: 700; font-size: .9rem; text-decoration: none; }
+  .play { background: #3ddc84; color: #04210f; }
+  .soon { background: rgba(255,214,102,.15); color: #ffd666; border: 1px solid rgba(255,214,102,.5); }
+  .links { margin-top: 10px; font-size: .8rem; }
+  .links a { color: #8fb6ff; margin-right: 12px; }
+  footer { margin-top: 44px; text-align: center; color: #8d9bc0; font-size: .85rem; }
+  footer a { color: #8fb6ff; }
+  @media (max-width: 520px) { .game { flex-direction: column; text-align: center; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="img/rbs-logo.png" alt="Rolling Byte Studio logo">
+    <h1>Rolling Byte Studio</h1>
+    <p>An indie studio making pixel-art mobile games for Android. Three games, one small team.</p>
+  </header>
+
+  <section class="games">
+    <article class="game">
+      <img src="img/depth-runner.png" alt="Depth Runner icon">
+      <div>
+        <h2>Depth Runner: Mining RPG</h2>
+        <p>Dig deep, build a colony and explore a living underground world.</p>
+        <a class="btn play" href="https://play.google.com/store/apps/details?id=com.depthrunner.game">Get it on Google Play</a>
+        <div class="links"><a href="https://timroll12.github.io/depth-runner-privacy/privacy-policy.html">Privacy policy</a></div>
+      </div>
+    </article>
+
+    <article class="game">
+      <img src="img/cosmic-crop.png" alt="Cosmic Crop icon">
+      <div>
+        <h2>Cosmic Crop</h2>
+        <p>A relaxing idle game: grow crops on your own planets and expand across the galaxy.</p>
+        <a class="btn play" href="https://play.google.com/store/apps/details?id=com.rollingbyte.cosmiccrop">Get it on Google Play</a>
+        <div class="links"><a href="https://timroll12.github.io/cosmic-crop-privacy/">Privacy policy</a></div>
+      </div>
+    </article>
+
+    <article class="game">
+      <img src="img/downwards.png" alt="Downwards icon">
+      <div>
+        <h2>Downwards: The Descent</h2>
+        <p>Descend through dangerous caves, fight turn by turn and see how deep you can go.</p>
+        <span class="btn soon">Coming soon</span>
+        <div class="links"><a href="https://timroll12.github.io/downwards-privacy/">Privacy policy</a></div>
+      </div>
+    </article>
+  </section>
+
+  <footer>&copy; 2026 Rolling Byte Studio. Android and Google Play are trademarks of Google LLC.</footer>
+</main>
+</body>
 </html>
