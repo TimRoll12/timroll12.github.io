@@ -10,13 +10,13 @@
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: radial-gradient(1200px 600px at 50% -10%, #12306a 0%, #070d22 60%, #040712 100%); color: #e8eefc; min-height: 100vh; }
-  main { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; }
+  main { max-width: 1040px; margin: 0 auto; padding: 48px 20px 64px; }
   header { text-align: center; margin-bottom: 40px; }
   header img { width: 150px; height: auto; }
   h1 { font-size: 2.2rem; margin: 16px 0 8px; color: #7fdcff; letter-spacing: .02em; }
   header p { margin: 0 auto; max-width: 560px; color: #b9c6e6; line-height: 1.5; }
-  .games { display: grid; gap: 18px; }
-  .game { display: flex; gap: 18px; align-items: center; padding: 18px; border-radius: 18px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); }
+  .games { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .game { display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center; padding: 22px 18px; border-radius: 18px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); }
   .game img { width: 96px; height: 96px; border-radius: 22px; flex: none; image-rendering: auto; }
   .game h2 { margin: 0 0 4px; font-size: 1.3rem; }
   .game p { margin: 0 0 10px; color: #b9c6e6; line-height: 1.45; font-size: .95rem; }
@@ -27,7 +27,11 @@
   .links a { color: #8fb6ff; margin-right: 12px; }
   footer { margin-top: 44px; text-align: center; color: #8d9bc0; font-size: .85rem; }
   footer a { color: #8fb6ff; }
-  @media (max-width: 520px) { .game { flex-direction: column; text-align: center; } }
+  .game > div { display: flex; flex-direction: column; align-items: center; flex: 1; width: 100%; }
+  .game p { flex: 1; }
+  .btn { margin: 3px 0; }
+  @media (max-width: 860px) { .games { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .games { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
