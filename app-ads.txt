@@ -1,5 +1,6 @@
 # Vungle/Liftoff
 vungle.com, 6a99896917527b2eaf812028, DIRECT, c107d686becd2d77
+liftoff.ai, 6a99896917527b2eaf812028, DIRECT, c107d686becd2d77
 
 # Start.io
 start.io, 165842537, DIRECT
